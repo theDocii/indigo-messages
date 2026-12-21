@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Unfolded / tablet width: keep bubbles from stretching across the whole screen -->
+    <item name="message_bubble_width_percent" format="float" type="dimen">0.55</item>
+</resources>
